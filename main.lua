@@ -4,7 +4,7 @@ local InterfaceManager = loadstring(game:HttpGet("https://raw.githubusercontent.
 
 local Window = Fluent:CreateWindow({
     Title = "Ultra Unfair - Auto Farm",
-    SubTitle = "v1.1 | by Gemini CLI",
+    SubTitle = "v1.1 | DORACAKE",
     TabWidth = 160,
     Size = UDim2.fromOffset(580, 460),
     Acrylic = true,
