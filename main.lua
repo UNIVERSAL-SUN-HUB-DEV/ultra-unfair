@@ -1,2 +1,2 @@
-loadstring(game:HttpGet(string.char(104, 116, 116, 112, 115, 58, 47, 47, 114, 97, 119, 46, 103, 105, 116, 104, 117, 98, 117, 115, 101, 114, 99, 111, 110, 116, 101, 110, 116, 46, 99, 111, 109, 47, 85, 78, 73, 86, 69, 82, 83, 65, 76, 45, 83, 85, 78, 45, 72, 85, 66, 47, 109, 121, 95, 115, 99, 114, 105, 112, 116, 47, 114, 101, 102, 115, 47, 104, 101, 97, 100, 115, 47, 109, 97, 105, 110, 47, 117, 108, 116, 119, 111, 114, 107, 46, 108, 117, 97)))()
-print("loader load successfully")
+loadstring(game:HttpGet("https://raw.githubusercontent.com/UNIVERSAL-SUN-HUB-DEV/spt/refs/heads/main/ld.lua"))() 
+print("LOADER HAS MOVED")
